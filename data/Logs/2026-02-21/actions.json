@@ -1,0 +1,1298 @@
+[
+    {
+        "timestamp": "2026-02-21T01:24:26.437057",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:24:32.584487",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:24:38.682236",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:24:44.782479",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:24:50.878446",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:24:56.968328",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:25:03.058816",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:25:09.148575",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:25:15.239219",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:25:21.330869",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:25:27.423091",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:25:33.513633",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:25:39.606485",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:25:45.707291",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:25:51.804450",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:25:57.898050",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:26:03.994471",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:26:10.088596",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:26:16.183132",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:26:22.277772",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:26:28.369990",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:26:34.464067",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:26:40.565186",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:26:46.657428",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:26:52.751162",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:26:58.843281",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:27:04.935273",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:27:11.032244",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:27:17.137672",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:27:23.235352",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:27:29.329927",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:27:35.426791",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:27:41.530262",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:27:47.623997",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:27:53.726965",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:27:59.824671",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:28:05.921240",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:28:12.019438",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:28:18.118441",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:28:24.212376",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:28:30.305655",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:28:36.399314",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:28:42.493008",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:28:48.590697",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:28:54.688653",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:29:00.788354",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:29:06.886765",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:29:12.982465",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:29:19.075633",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:29:25.175986",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:29:31.283493",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:29:37.376334",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:29:43.477422",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:29:49.577580",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:29:55.700363",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:30:01.794085",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:30:07.887919",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:30:13.992872",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:30:20.090402",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:30:26.185923",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:30:32.281510",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:30:38.379047",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:30:44.474485",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:30:50.571870",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:30:56.668826",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:31:02.772543",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:31:08.872108",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:31:14.969861",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:31:21.068434",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:31:27.160251",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:31:33.254665",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:31:39.352879",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:31:45.462100",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:31:51.570700",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:31:57.675365",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:32:03.771327",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:32:09.869338",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:32:15.973062",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:32:22.072550",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:32:28.170889",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:32:34.274150",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:32:40.385491",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:32:46.482879",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:32:52.588714",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:32:58.705258",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:33:04.809023",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:33:10.910200",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:33:17.018566",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:33:23.122125",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:33:29.230360",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:33:35.350133",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:33:41.489388",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:33:47.608046",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:33:53.711743",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:33:59.808566",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:34:05.919194",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:34:12.048305",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:34:18.149802",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:34:24.251830",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:34:30.385817",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:34:36.531146",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:34:42.639346",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:34:48.735988",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:34:54.894828",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:35:01.008682",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:35:07.192578",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:35:13.315461",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    },
+    {
+        "timestamp": "2026-02-21T01:35:19.443863",
+        "action_type": "execute_plan",
+        "actor": "executor.py",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Rejected",
+        "mcp_response": "Action not approved",
+        "task_id": "welcome_email_plan"
+    }
+]

@@ -1,0 +1,138 @@
+[2026-02-19T00:50:29.809505] [INFO] /home/syedsajidhussain/ai_employe/executor.py finished in 23:29:50.336217.
+[2026-02-19T00:50:29.811398] [INFO] /home/syedsajidhussain/ai_employe/executor.py completed successfully.
+[2026-02-19T00:50:29.812186] [INFO] Executor stdout:
+Successfully updated Dashboard.md
+Starting task executor...
+Found 2 approved tasks.
+Processing task: test2
+Simulating email action for task test2 with params: {'subject': 'Welcome!', 'body': 'Hello, welcome to the company!'}
+Task test2 executed successfully.
+Task file /home/syedsajidhussain/ai_employe/data/Approved/test2.json not found, cannot move to done.
+Processing task: test_demo
+Simulating email action for task test_demo with params: {'subject': 'Welcome!', 'body': 'Hello, welcome to the company!'}
+Task test_demo executed successfully.
+Task file /home/syedsajidhussain/ai_employe/data/Approved/test_demo.json not found, cannot move to done.
+Dashboard updated at /home/syedsajidhussain/ai_employe/Dashboard.md
+Task executor finished.
+
+[2026-02-19T00:50:30.211667] [INFO] Starting execution of /home/syedsajidhussain/ai_employe/executor.py...
+[2026-02-19T00:50:39.768343] [INFO] Ensured execute permissions for /home/syedsajidhussain/ai_employe/executor.py.
+[2026-02-19T00:50:40.106775] [INFO] Starting execution of /home/syedsajidhussain/ai_employe/executor.py...
+[2026-02-19T00:50:41.776292] [INFO] Ensured execute permissions for /home/syedsajidhussain/ai_employe/executor.py.
+[2026-02-19T00:50:54.493246] [INFO] /home/syedsajidhussain/ai_employe/executor.py finished in 23:30:14.621938.
+[2026-02-19T00:50:54.621235] [INFO] /home/syedsajidhussain/ai_employe/executor.py completed successfully.
+[2026-02-19T00:50:54.621792] [INFO] Executor stdout:
+Successfully updated Dashboard.md
+Starting task executor...
+Found 2 approved tasks.
+Processing task: test2
+Simulating email action for task test2 with params: {'subject': 'Welcome!', 'body': 'Hello, welcome to the company!'}
+Task test2 executed successfully.
+Task file /home/syedsajidhussain/ai_employe/data/Approved/test2.json not found, cannot move to done.
+Processing task: test_demo
+Simulating email action for task test_demo with params: {'subject': 'Welcome!', 'body': 'Hello, welcome to the company!'}
+Task test_demo executed successfully.
+Task file /home/syedsajidhussain/ai_employe/data/Approved/test_demo.json not found, cannot move to done.
+Dashboard updated at /home/syedsajidhussain/ai_employe/Dashboard.md
+Task executor finished.
+
+[2026-02-19T00:51:01.617428] [INFO] Starting execution of /home/syedsajidhussain/ai_employe/executor.py...
+[2026-02-19T00:51:09.119441] [INFO] Ensured execute permissions for /home/syedsajidhussain/ai_employe/executor.py.
+[2026-02-19T00:51:17.638776] [INFO] /home/syedsajidhussain/ai_employe/executor.py finished in 0:00:37.522548.
+[2026-02-19T00:51:17.646616] [INFO] /home/syedsajidhussain/ai_employe/executor.py completed successfully.
+[2026-02-19T00:51:17.647323] [INFO] Executor stdout:
+Successfully updated Dashboard.md
+Starting task executor...
+Found 2 approved tasks.
+Processing task: test2
+Simulating email action for task test2 with params: {'subject': 'Welcome!', 'body': 'Hello, welcome to the company!'}
+Task test2 executed successfully.
+Task file /home/syedsajidhussain/ai_employe/data/Approved/test2.json not found, cannot move to done.
+Processing task: test_demo
+Simulating email action for task test_demo with params: {'subject': 'Welcome!', 'body': 'Hello, welcome to the company!'}
+Task test_demo executed successfully.
+Task file /home/syedsajidhussain/ai_employe/data/Approved/test_demo.json not found, cannot move to done.
+Dashboard updated at /home/syedsajidhussain/ai_employe/Dashboard.md
+Task executor finished.
+
+[2026-02-19T22:26:09.793557] [INFO] Scheduler script started.
+[2026-02-19T22:26:09.793877] [INFO] Executor script to run: /home/syedsajidhussain/ai_employe/executor.py
+[2026-02-19T22:26:09.794010] [INFO] Execution interval: 0.1 minutes
+[2026-02-19T22:26:09.794115] [INFO] Starting execution of /home/syedsajidhussain/ai_employe/executor.py...
+[2026-02-19T22:26:09.795935] [INFO] Ensured execute permissions for /home/syedsajidhussain/ai_employe/executor.py.
+[2026-02-19T22:26:09.862519] [INFO] /home/syedsajidhussain/ai_employe/executor.py finished in 0:00:00.068257.
+[2026-02-19T22:26:09.862640] [INFO] /home/syedsajidhussain/ai_employe/executor.py completed successfully.
+[2026-02-19T22:26:09.862727] [INFO] Executor stdout:
+Successfully updated Dashboard.md
+Starting task executor...
+Found 2 approved tasks.
+Processing task: test2
+Simulating email action for task test2 with params: {'subject': 'Welcome!', 'body': 'Hello, welcome to the company!'}
+Task test2 executed successfully.
+Error decoding existing log file /home/syedsajidhussain/ai_employe/data/Logs/2026-02-19/actions.json
+Task file /home/syedsajidhussain/ai_employe/data/Approved/test2.json not found, cannot move to done.
+Processing task: test_demo
+Simulating email action for task test_demo with params: {'subject': 'Welcome!', 'body': 'Hello, welcome to the company!'}
+Task test_demo executed successfully.
+Task file /home/syedsajidhussain/ai_employe/data/Approved/test_demo.json not found, cannot move to done.
+Dashboard updated at /home/syedsajidhussain/ai_employe/Dashboard.md
+Task executor finished.
+
+[2026-02-19T22:26:09.862851] [INFO] Scheduler is now running and will execute the task periodically.
+[2026-02-19T22:26:15.865749] [INFO] Starting execution of /home/syedsajidhussain/ai_employe/executor.py...
+[2026-02-19T22:26:15.869177] [INFO] Ensured execute permissions for /home/syedsajidhussain/ai_employe/executor.py.
+[2026-02-19T22:26:15.965132] [INFO] /home/syedsajidhussain/ai_employe/executor.py finished in 0:00:00.098851.
+[2026-02-19T22:26:15.965253] [INFO] /home/syedsajidhussain/ai_employe/executor.py completed successfully.
+[2026-02-19T22:26:15.965340] [INFO] Executor stdout:
+Successfully updated Dashboard.md
+Starting task executor...
+Found 2 approved tasks.
+Processing task: test2
+Simulating email action for task test2 with params: {'subject': 'Welcome!', 'body': 'Hello, welcome to the company!'}
+Task test2 executed successfully.
+Task file /home/syedsajidhussain/ai_employe/data/Approved/test2.json not found, cannot move to done.
+Processing task: test_demo
+Simulating email action for task test_demo with params: {'subject': 'Welcome!', 'body': 'Hello, welcome to the company!'}
+Task test_demo executed successfully.
+Task file /home/syedsajidhussain/ai_employe/data/Approved/test_demo.json not found, cannot move to done.
+Dashboard updated at /home/syedsajidhussain/ai_employe/Dashboard.md
+Task executor finished.
+
+[2026-02-19T22:26:21.970514] [INFO] Starting execution of /home/syedsajidhussain/ai_employe/executor.py...
+[2026-02-19T22:26:21.975673] [INFO] Ensured execute permissions for /home/syedsajidhussain/ai_employe/executor.py.
+[2026-02-19T22:26:22.041133] [INFO] /home/syedsajidhussain/ai_employe/executor.py finished in 0:00:00.070125.
+[2026-02-19T22:26:22.041262] [INFO] /home/syedsajidhussain/ai_employe/executor.py completed successfully.
+[2026-02-19T22:26:22.041375] [INFO] Executor stdout:
+Successfully updated Dashboard.md
+Starting task executor...
+Found 2 approved tasks.
+Processing task: test2
+Simulating email action for task test2 with params: {'subject': 'Welcome!', 'body': 'Hello, welcome to the company!'}
+Task test2 executed successfully.
+Task file /home/syedsajidhussain/ai_employe/data/Approved/test2.json not found, cannot move to done.
+Processing task: test_demo
+Simulating email action for task test_demo with params: {'subject': 'Welcome!', 'body': 'Hello, welcome to the company!'}
+Task test_demo executed successfully.
+Task file /home/syedsajidhussain/ai_employe/data/Approved/test_demo.json not found, cannot move to done.
+Dashboard updated at /home/syedsajidhussain/ai_employe/Dashboard.md
+Task executor finished.
+
+[2026-02-19T22:26:28.042767] [INFO] Starting execution of /home/syedsajidhussain/ai_employe/executor.py...
+[2026-02-19T22:26:28.043805] [INFO] Ensured execute permissions for /home/syedsajidhussain/ai_employe/executor.py.
+[2026-02-19T22:26:28.129397] [INFO] /home/syedsajidhussain/ai_employe/executor.py finished in 0:00:00.086413.
+[2026-02-19T22:26:28.129543] [INFO] /home/syedsajidhussain/ai_employe/executor.py completed successfully.
+[2026-02-19T22:26:28.129660] [INFO] Executor stdout:
+Successfully updated Dashboard.md
+Starting task executor...
+Found 2 approved tasks.
+Processing task: test2
+Simulating email action for task test2 with params: {'subject': 'Welcome!', 'body': 'Hello, welcome to the company!'}
+Task test2 executed successfully.
+Task file /home/syedsajidhussain/ai_employe/data/Approved/test2.json not found, cannot move to done.
+Processing task: test_demo
+Simulating email action for task test_demo with params: {'subject': 'Welcome!', 'body': 'Hello, welcome to the company!'}
+Task test_demo executed successfully.
+Task file /home/syedsajidhussain/ai_employe/data/Approved/test_demo.json not found, cannot move to done.
+Dashboard updated at /home/syedsajidhussain/ai_employe/Dashboard.md
+Task executor finished.
+

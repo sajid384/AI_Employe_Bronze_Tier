@@ -1,0 +1,13 @@
+[Unit]
+Description=AI Employee Vault Scheduler
+After=network.target
+
+[Service]
+Type=simple
+User=syedsajidhussain
+WorkingDirectory=/home/syedsajidhussain/ai_employe
+ExecStart=/usr/bin/python3.13 /home/syedsajidhussain/ai_employe/run_scheduler.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

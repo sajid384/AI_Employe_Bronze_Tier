@@ -1,0 +1,12 @@
+{
+    "subject": "Implement plan for welcome_email",
+    "description": "Execute task for welcome_email",
+    "action_type": "execute_plan",
+    "parameters": {
+        "action_type": "email",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        }
+    }
+}

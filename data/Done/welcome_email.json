@@ -1,0 +1,9 @@
+{
+    "task_id": "welcome_email",
+    "description": "Execute email task",
+    "action_type": "email",
+    "parameters": {
+        "subject": "Welcome!",
+        "body": "Hello, welcome to the company!"
+    }
+}

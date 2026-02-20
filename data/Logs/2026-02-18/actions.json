@@ -1,0 +1,82 @@
+[
+    {
+        "timestamp": "2026-02-18T01:20:28.270568",
+        "action_type": "email",
+        "actor": "executor.py",
+        "target": "new_employee@example.com",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Approved",
+        "mcp_response": {
+            "status": "success",
+            "message": "Email sent successfully"
+        },
+        "task_id": "test_demo"
+    },
+    {
+        "timestamp": "2026-02-18T01:20:46.081762",
+        "action_type": "email",
+        "actor": "executor.py",
+        "target": "user@example.com",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Approved",
+        "mcp_response": {
+            "status": "success",
+            "message": "Email sent successfully"
+        },
+        "task_id": "test2"
+    },
+    {
+        "timestamp": "2026-02-18T01:20:46.089822",
+        "action_type": "email",
+        "actor": "executor.py",
+        "target": "new_employee@example.com",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Approved",
+        "mcp_response": {
+            "status": "success",
+            "message": "Email sent successfully"
+        },
+        "task_id": "test_demo"
+    },
+    {
+        "timestamp": "2026-02-18T01:20:46.100888",
+        "action_type": "email",
+        "actor": "executor.py",
+        "target": "user@example.com",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Approved",
+        "mcp_response": {
+            "status": "success",
+            "message": "Email sent successfully"
+        },
+        "task_id": "test2"
+    },
+    {
+        "timestamp": "2026-02-18T01:20:46.103176",
+        "action_type": "email",
+        "actor": "executor.py",
+        "target": "new_employee@example.com",
+        "parameters": {
+            "subject": "Welcome!",
+            "body": "Hello, welcome to the company!"
+        },
+        "approval_status": "Approved",
+        "mcp_response": {
+            "status": "success",
+            "message": "Email sent successfully"
+        },
+        "task_id": "test_demo"
+    }
+]
